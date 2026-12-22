@@ -1,0 +1,86 @@
+
+============================================================
+       SOLAR POWER & SPACE WEATHER DATA ANALYSIS
+                    FINAL PROJECT REPORT
+============================================================
+
+1. DATA OVERVIEW
+------------------------------------------------------------
+Space Weather observations: 7,773
+Solar Power observations: 38,876
+
+2. DATA PREPROCESSING
+------------------------------------------------------------
+- Missing values were handled.
+- Invalid sentinel values were converted to NaN.
+- Duplicate records were removed.
+- Missing numerical values were interpolated.
+- Timestamps were converted and aligned.
+
+3. EXPLORATORY DATA ANALYSIS
+------------------------------------------------------------
+- Solar power distributions were analyzed.
+- Daily and hourly patterns were investigated.
+- Solar panel performance was compared.
+- Space weather variables were explored.
+
+4. SOLAR PANEL PERFORMANCE
+------------------------------------------------------------
+Panel 1 Contribution: 54.28%
+Panel 2 Contribution: 45.72%
+
+Panel 1 Mean Power: 1.2023 W
+Panel 2 Mean Power: 1.0125 W
+
+5. STATISTICAL ANALYSIS
+------------------------------------------------------------
+- Correlation analysis showed very weak relationships.
+- No statistically significant correlations remained
+  after Bonferroni correction.
+- ANOVA found no significant differences across
+  Proton Flux quartiles.
+
+6. MACHINE LEARNING
+------------------------------------------------------------
+Algorithm: Random Forest Regressor
+
+Best feature set: 10 features
+
+Random Split:
+MAE: 1.6398 W
+RMSE: 1.7648 W
+R2 Score: 0.3339
+
+Chronological Split:
+MAE: 2.1784 W
+RMSE: 2.2475 W
+R2 Score: -0.0825
+
+7. MODEL INTERPRETATION
+------------------------------------------------------------
+- ASY_D, ASY_H, AU and AL were among the most
+  important features.
+- Permutation importance confirmed the relevance
+  of geomagnetic indices.
+- Model performance decreased on future unseen data.
+
+8. FINAL CONCLUSION
+------------------------------------------------------------
+The analysis identified differences between the two
+solar panels and explored relationships between
+space weather conditions and solar power generation.
+
+The Random Forest model showed limited predictive
+performance, particularly under chronological evaluation.
+
+The negative chronological R2 score indicates that
+the model did not outperform a simple test-set mean
+baseline on unseen future observations.
+
+Further improvements may require additional temporal
+features, solar illumination information, and more
+advanced time-series modeling approaches.
+
+============================================================
+                    END OF REPORT
+============================================================
